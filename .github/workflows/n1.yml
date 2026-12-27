@@ -1,4 +1,4 @@
-name: Update cokott Pl
+name: Update cokott kopi
 
 on:
   workflow_dispatch: # Cuma bisa di-run manual & ditembak cron-job.org
